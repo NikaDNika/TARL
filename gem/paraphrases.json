@@ -1,0 +1,209 @@
+{
+  "align the rope with the line": [
+    "place the rope along the line",
+    "arrange the rope to match the line",
+    "position the rope so it aligns with the line",
+    "set the rope to follow the line"
+  ],
+  "pick the rope": [
+    "grasp the rope",
+    "pick up the rope",
+    "lift the rope",
+    "take the rope"
+  ],
+  "align it with the line": [
+    "place it along the line",
+    "arrange it to match the line",
+    "position it so it aligns with the line",
+    "set it to follow the line"
+  ],
+
+  "put the object in the matching shape": [
+    "place the object into the matching shape",
+    "insert the object into the corresponding shape",
+    "put the item in the matching slot",
+    "fit the object into the matching shape"
+  ],
+  "pick the object": [
+    "grasp the object",
+    "pick up the object",
+    "lift the object",
+    "take the object"
+  ],
+  "place it in the matching shape": [
+    "put it into the matching shape",
+    "insert it into the corresponding shape",
+    "fit it into the matching slot",
+    "place it inside the matching shape"
+  ],
+
+  "pack the matching boxes together": [
+    "put the matching boxes together",
+    "group the matching boxes together",
+    "pack the paired boxes together",
+    "place the matching boxes in the same area"
+  ],
+  "pick the box": [
+    "grasp the box",
+    "pick up the box",
+    "lift the box",
+    "take the box"
+  ],
+  "place it with the matching box": [
+    "put it next to the matching box",
+    "place it together with the matching box",
+    "move it to the matching box",
+    "set it with the matching box"
+  ],
+
+  "pack the shape in the container": [
+    "place the shape in the container",
+    "put the shape into the container",
+    "pack the object into the container",
+    "insert the shape into the container"
+  ],
+  "pick the shape": [
+    "grasp the shape",
+    "pick up the shape",
+    "lift the shape",
+    "take the shape"
+  ],
+  "place it in the container": [
+    "put it into the container",
+    "place it inside the container",
+    "insert it into the container",
+    "set it in the container"
+  ],
+
+  "pack the objects in the box": [
+    "place the objects in the box",
+    "put the objects into the box",
+    "pack the items in the box",
+    "move the objects into the box"
+  ],
+  "place it in the box": [
+    "put it into the box",
+    "place it inside the box",
+    "insert it into the box",
+    "set it in the box"
+  ],
+
+  "pack the object in the box": [
+    "place the object in the box",
+    "put the object into the box",
+    "pack the item in the box",
+    "move the object into the box"
+  ],
+
+  "put the red block in the bowl": [
+    "place the red block into the bowl",
+    "put the red cube into the bowl",
+    "set the red block down inside the bowl",
+    "move the red block into the bowl"
+  ],
+  "put the blue block in the bowl": [
+    "place the blue block into the bowl",
+    "put the blue cube into the bowl",
+    "set the blue block down inside the bowl",
+    "move the blue block into the bowl"
+  ],
+  "put the green block in the bowl": [
+    "place the green block into the bowl",
+    "put the green cube into the bowl",
+    "set the green block down inside the bowl",
+    "move the green block into the bowl"
+  ],
+  "put the yellow block in the bowl": [
+    "place the yellow block into the bowl",
+    "put the yellow cube into the bowl",
+    "set the yellow block down inside the bowl",
+    "move the yellow block into the bowl"
+  ],
+  "pick the red block": [
+    "grasp the red block",
+    "pick up the red block",
+    "lift the red cube",
+    "take the red block"
+  ],
+  "pick the blue block": [
+    "grasp the blue block",
+    "pick up the blue block",
+    "lift the blue cube",
+    "take the blue block"
+  ],
+  "pick the green block": [
+    "grasp the green block",
+    "pick up the green block",
+    "lift the green cube",
+    "take the green block"
+  ],
+  "pick the yellow block": [
+    "grasp the yellow block",
+    "pick up the yellow block",
+    "lift the yellow cube",
+    "take the yellow block"
+  ],
+  "put it in the bowl": [
+    "put it into the bowl",
+    "place it in the bowl",
+    "set it down inside the bowl",
+    "move it into the bowl"
+  ],
+
+  "separate the pile into the zone": [
+    "move the pile into the zone",
+    "place the pile in the zone",
+    "separate the objects into the zone",
+    "put the pile into the target zone"
+  ],
+  "pick from the pile": [
+    "grasp an item from the pile",
+    "pick up an object from the pile",
+    "take something from the pile",
+    "lift an item from the pile"
+  ],
+  "place it in the zone": [
+    "put it into the zone",
+    "move it to the zone",
+    "place it inside the zone",
+    "set it in the zone"
+  ],
+
+  "stack the blocks into a pyramid": [
+    "build a pyramid with the blocks",
+    "arrange the blocks into a pyramid",
+    "place the blocks to form a pyramid",
+    "stack the blocks to make a pyramid"
+  ],
+  "pick the block": [
+    "grasp the block",
+    "pick up the block",
+    "lift the block",
+    "take the block"
+  ],
+  "place it on the pyramid": [
+    "put it on the pyramid",
+    "set it on the pyramid",
+    "place it onto the pyramid structure",
+    "move it onto the pyramid"
+  ],
+
+  "move the ring to the target rod": [
+    "place the ring on the target rod",
+    "put the ring onto the target rod",
+    "move the disk to the target rod",
+    "transfer the ring to the target rod"
+  ],
+  "pick the ring": [
+    "grasp the ring",
+    "pick up the ring",
+    "lift the ring",
+    "take the ring"
+  ],
+  "place it on the target rod": [
+    "put it on the target rod",
+    "set it onto the target rod",
+    "move it to the target rod",
+    "place it onto the destination rod"
+  ]
+}

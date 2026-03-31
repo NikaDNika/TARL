@@ -1,0 +1,605 @@
+{
+  "align the rope with the line": [
+    {
+      "text": "align 这条 rope with the line",
+      "type": "code_mixed"
+    },
+    {
+      "text": "把 rope 对齐到 the line",
+      "type": "code_mixed"
+    },
+    {
+      "text": "line up the rope with that line",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请把那条 rope 弄到和 line 对齐",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+  "pick the rope": [
+    {
+      "text": "pick 这条 rope",
+      "type": "code_mixed"
+    },
+    {
+      "text": "拿起 the rope",
+      "type": "code_mixed"
+    },
+    {
+      "text": "grab that rope",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请抓那个 rope",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+  "align it with the line": [
+    {
+      "text": "align 它 with the line",
+      "type": "code_mixed"
+    },
+    {
+      "text": "把它对齐到 line",
+      "type": "code_mixed"
+    },
+    {
+      "text": "line it up with the line",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请把它弄到和 line 对齐",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+
+  "put the object in the matching shape": [
+    {
+      "text": "put 这个 object in the matching shape",
+      "type": "code_mixed"
+    },
+    {
+      "text": "把 object 放进 matching shape",
+      "type": "code_mixed"
+    },
+    {
+      "text": "place the object in the right shape",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请把那个 object 放到对应的 shape 里",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+  "pick the object": [
+    {
+      "text": "pick 这个 object",
+      "type": "code_mixed"
+    },
+    {
+      "text": "拿起 the object",
+      "type": "code_mixed"
+    },
+    {
+      "text": "grab that object",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请抓那个 object",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+  "place it in the matching shape": [
+    {
+      "text": "place 它 in the matching shape",
+      "type": "code_mixed"
+    },
+    {
+      "text": "把它放进 matching shape",
+      "type": "code_mixed"
+    },
+    {
+      "text": "put it in the right shape",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请把它放到对应的 shape 里",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+
+  "pack the matching boxes together": [
+    {
+      "text": "pack 这些 matching boxes together",
+      "type": "code_mixed"
+    },
+    {
+      "text": "把 matching boxes 放到一起",
+      "type": "code_mixed"
+    },
+    {
+      "text": "group the boxes with their matches",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请把对应的 boxes 放在一起",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+  "pick the box": [
+    {
+      "text": "pick 这个 box",
+      "type": "code_mixed"
+    },
+    {
+      "text": "拿起 the box",
+      "type": "code_mixed"
+    },
+    {
+      "text": "grab that box",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请抓那个 box",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+  "place it with the matching box": [
+    {
+      "text": "place 它 with the matching box",
+      "type": "code_mixed"
+    },
+    {
+      "text": "把它放到 matching box 旁边",
+      "type": "code_mixed"
+    },
+    {
+      "text": "put it with its pair",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请把它放到对应的 box 那边",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+
+  "pack the shape in the container": [
+    {
+      "text": "pack 这个 shape in the container",
+      "type": "code_mixed"
+    },
+    {
+      "text": "把 shape 放进 the container",
+      "type": "code_mixed"
+    },
+    {
+      "text": "put the shape into the right container",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请把那个 shape 放到 container 里",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+  "pick the shape": [
+    {
+      "text": "pick 这个 shape",
+      "type": "code_mixed"
+    },
+    {
+      "text": "拿起 the shape",
+      "type": "code_mixed"
+    },
+    {
+      "text": "grab that shape",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请抓那个 shape",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+  "place it in the container": [
+    {
+      "text": "place 它 in the container",
+      "type": "code_mixed"
+    },
+    {
+      "text": "把它放进 container",
+      "type": "code_mixed"
+    },
+    {
+      "text": "put it in there",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请把它放到那个 container 里",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+
+  "pack the objects in the box": [
+    {
+      "text": "pack 这些 objects in the box",
+      "type": "code_mixed"
+    },
+    {
+      "text": "把 objects 放进 the box",
+      "type": "code_mixed"
+    },
+    {
+      "text": "put the objects into that box",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请把那些 objects 装到 box 里",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+  "place it in the box": [
+    {
+      "text": "place 它 in the box",
+      "type": "code_mixed"
+    },
+    {
+      "text": "把它放进 box",
+      "type": "code_mixed"
+    },
+    {
+      "text": "put it in there",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请把它放到那个 box 里面",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+
+  "pack the object in the box": [
+    {
+      "text": "pack 这个 object in the box",
+      "type": "code_mixed"
+    },
+    {
+      "text": "把 object 放进 the box",
+      "type": "code_mixed"
+    },
+    {
+      "text": "put the object into that box",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请把那个 object 装到 box 里",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+
+  "put the red block in the bowl": [
+    {
+      "text": "put 这个 red block into the bowl",
+      "type": "code_mixed"
+    },
+    {
+      "text": "把 red block 放到 bowl 里面",
+      "type": "code_mixed"
+    },
+    {
+      "text": "can you put the red one in the bowl",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请把那个 red block 放进 bowl",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+  "put the blue block in the bowl": [
+    {
+      "text": "put 这个 blue block into the bowl",
+      "type": "code_mixed"
+    },
+    {
+      "text": "把 blue block 放到 bowl 里面",
+      "type": "code_mixed"
+    },
+    {
+      "text": "can you put the blue one in the bowl",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请把那个 blue block 放进 bowl",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+  "put the green block in the bowl": [
+    {
+      "text": "put 这个 green block into the bowl",
+      "type": "code_mixed"
+    },
+    {
+      "text": "把 green block 放到 bowl 里面",
+      "type": "code_mixed"
+    },
+    {
+      "text": "can you put the green one in the bowl",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请把那个 green block 放进 bowl",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+  "put the yellow block in the bowl": [
+    {
+      "text": "put 这个 yellow block into the bowl",
+      "type": "code_mixed"
+    },
+    {
+      "text": "把 yellow block 放到 bowl 里面",
+      "type": "code_mixed"
+    },
+    {
+      "text": "can you put the yellow one in the bowl",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请把那个 yellow block 放进 bowl",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+  "pick the red block": [
+    {
+      "text": "pick 这个 red block",
+      "type": "code_mixed"
+    },
+    {
+      "text": "拿起 the red block",
+      "type": "code_mixed"
+    },
+    {
+      "text": "grab the red one",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请抓那个 red block",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+  "pick the blue block": [
+    {
+      "text": "pick 这个 blue block",
+      "type": "code_mixed"
+    },
+    {
+      "text": "拿起 the blue block",
+      "type": "code_mixed"
+    },
+    {
+      "text": "grab the blue one",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请抓那个 blue block",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+  "pick the green block": [
+    {
+      "text": "pick 这个 green block",
+      "type": "code_mixed"
+    },
+    {
+      "text": "拿起 the green block",
+      "type": "code_mixed"
+    },
+    {
+      "text": "grab the green one",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请抓那个 green block",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+  "pick the yellow block": [
+    {
+      "text": "pick 这个 yellow block",
+      "type": "code_mixed"
+    },
+    {
+      "text": "拿起 the yellow block",
+      "type": "code_mixed"
+    },
+    {
+      "text": "grab the yellow one",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请抓那个 yellow block",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+  "put it in the bowl": [
+    {
+      "text": "put it 到 the bowl 里",
+      "type": "code_mixed"
+    },
+    {
+      "text": "把它放进 bowl",
+      "type": "code_mixed"
+    },
+    {
+      "text": "put that in the bowl",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请把它放到 bowl 里面",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+
+  "separate the pile into the zone": [
+    {
+      "text": "separate 这堆 pile into the zone",
+      "type": "code_mixed"
+    },
+    {
+      "text": "把 pile 分到 zone 里面",
+      "type": "code_mixed"
+    },
+    {
+      "text": "move the pile into that zone",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请把那堆东西弄到 zone 里",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+  "pick from the pile": [
+    {
+      "text": "pick 一个 from the pile",
+      "type": "code_mixed"
+    },
+    {
+      "text": "从 pile 里拿一个",
+      "type": "code_mixed"
+    },
+    {
+      "text": "grab one from there",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请从那堆 pile 里抓一个",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+  "place it in the zone": [
+    {
+      "text": "place 它 in the zone",
+      "type": "code_mixed"
+    },
+    {
+      "text": "把它放进 zone",
+      "type": "code_mixed"
+    },
+    {
+      "text": "put it over there in the zone",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请把它放到那个 zone 里",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+
+  "stack the blocks into a pyramid": [
+    {
+      "text": "stack 这些 blocks into a pyramid",
+      "type": "code_mixed"
+    },
+    {
+      "text": "把 blocks 堆成 a pyramid",
+      "type": "code_mixed"
+    },
+    {
+      "text": "build the pyramid with the blocks",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请把这些 block 堆成 pyramid",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+  "pick the block": [
+    {
+      "text": "pick 这个 block",
+      "type": "code_mixed"
+    },
+    {
+      "text": "拿起 the block",
+      "type": "code_mixed"
+    },
+    {
+      "text": "grab that one block",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请抓那个 block",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+  "place it on the pyramid": [
+    {
+      "text": "place 它 on the pyramid",
+      "type": "code_mixed"
+    },
+    {
+      "text": "把它放到 pyramid 上面",
+      "type": "code_mixed"
+    },
+    {
+      "text": "put it up on the pyramid",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请把它放到那个 pyramid 上",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+
+  "move the ring to the target rod": [
+    {
+      "text": "move 这个 ring to the target rod",
+      "type": "code_mixed"
+    },
+    {
+      "text": "把 ring 移到 target rod",
+      "type": "code_mixed"
+    },
+    {
+      "text": "put the ring on that target rod",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请把那个 ring 放到 target rod 上",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+  "pick the ring": [
+    {
+      "text": "pick 这个 ring",
+      "type": "code_mixed"
+    },
+    {
+      "text": "拿起 the ring",
+      "type": "code_mixed"
+    },
+    {
+      "text": "grab that ring",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请抓那个 ring",
+      "type": "code_mixed_ambiguous"
+    }
+  ],
+  "place it on the target rod": [
+    {
+      "text": "place 它 on the target rod",
+      "type": "code_mixed"
+    },
+    {
+      "text": "把它放到 target rod 上",
+      "type": "code_mixed"
+    },
+    {
+      "text": "put it onto that rod",
+      "type": "slightly_ambiguous"
+    },
+    {
+      "text": "请把它放到那个 target rod 上面",
+      "type": "code_mixed_ambiguous"
+    }
+  ]
+}
