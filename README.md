@@ -489,7 +489,3 @@ If you find this repository useful, please consider citing:
 ```
 
 ---
-## License
-
-Please refer to the `LICENSE` file in this repository.
-```
